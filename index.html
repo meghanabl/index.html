@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meghana B L | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #f5f5f4, #fafaf9);
+      color: #1f2933;
+      scroll-behavior: smooth;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #374151, #6b7280);
+      color: white;
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      opacity: 0.95;
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+
+    /* Navbar */
+    nav {
+      background: #1f2937;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 14px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #d1d5db;
+    }
+
+    /* Sections */
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #374151;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    /* Cards */
+    .card {
+      background: white;
+      padding: 22px;
+      margin: 18px 0;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 35px rgba(0,0,0,0.12);
+    }
+
+    /* Skills grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .skill-box {
+      background: #f3f4f6;
+      padding: 14px;
+      border-radius: 12px;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    /* Button */
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      background: linear-gradient(135deg, #374151, #6b7280);
+      color: white;
+      border-radius: 999px;
+      text-decoration: none;
+      margin-top: 18px;
+      font-weight: 600;
+      transition: 0.25s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #1f2937;
+      color: white;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Hi, I'm Meghana B L 👋</h1>
+  <p>Medical Electronics Engineer • Web & App Developer • Problem Solver</p>
+  <a class="btn" href="#contact">Contact Me</a>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I am a 3rd-year Medical Electronics Engineering student at MS Ramaiah Institute of Technology. I enjoy building responsive web applications and mobile apps. Recently, I have been focusing on web development and strengthening my frontend skills. I am passionate about learning new technologies and solving real-world problems through engineering and software development.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-box">Java</div>
+    <div class="skill-box">C / C++</div>
+    <div class="skill-box">Python</div>
+    <div class="skill-box">HTML & CSS</div>
+    <div class="skill-box">JavaScript</div>
+    <div class="skill-box">Flutter & Dart</div>
+    <div class="skill-box">SQL</div>
+    <div class="skill-box">Git & GitHub</div>
+    <div class="skill-box">Arduino</div>
+    <div class="skill-box">Embedded Systems</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>🫀 ECG Signal Analysis and Conditioning</h3>
+    <p>
+      Studied ECG waveform characteristics and implemented heart rate calculation. Analyzed signal conditioning requirements for biomedical signal processing applications.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>🚶 Motion Sensor System using Arduino & PIR</h3>
+    <p>
+      Designed and simulated a motion detection system using PIR sensor and Arduino. Implemented sensor interfacing and embedded logic for real-time detection.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>📱 E-commerce Mobile App (Flutter)</h3>
+    <p>
+      Developed a basic e-commerce mobile application using Flutter and Dart. Designed UI screens and implemented smooth navigation flow under mentor guidance.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>🌐 Responsive Portfolio Website (Web Development)</h3>
+    <p>
+      Recently built a responsive personal portfolio using HTML, CSS, and JavaScript. Focused on clean UI design, responsive layout, and modern web practices.
+    </p>
+  </div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p><b>Email:</b> Meghanabl259@gmail.com</p>
+    <p><b>GitHub:</b> https://github.com/meghanabl</p>
+    <p><b>Location:</b> Bengaluru, India</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Meghana B L • Built with ❤️</p>
+</footer>
+
+</body>
+</html>
